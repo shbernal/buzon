@@ -58,7 +58,8 @@ curl -fsSL https://github.com/shbernal/buzon/releases/latest/download/buzon-linu
 buzon reads its passwords from `BUZON_SITE_PASSWORD` and `BUZON_ADMIN_PASSWORD`, or else from
 the keyring: the Secret Service through `secret-tool` on Linux, the Keychain on macOS.
 
-Shell completion covers commands, flags, and the addresses and sites in the registry:
+Shell completion covers commands, flags, the configured domains, and the addresses and sites in
+the registry:
 
 ```sh
 buzon completion bash > ~/.local/share/bash-completion/completions/buzon
@@ -124,6 +125,8 @@ buzon new lte --site github --note "GitHub account for side projects"
 | `read <address>`                 | Print the latest mail, `--all`, or one `--id`              |
 | `list`, `show <address>`         | Registry entries, filtered by `--tier` or `--site`         |
 | `note`, `delete`, `adopt`        | Edit, remove, or take in an address made elsewhere         |
+| `reissue <address>`              | Fresh credentials from the admin API, or `--all`           |
+| `delete-mail <address> <id>`     | Delete one mail                                            |
 | `route <address>`                | Give an address on a routed domain its routing rule        |
 | `init --deploy`                  | First install: database, schema, secrets and release       |
 | `secrets push`                   | Put the passwords and the JWT secret on the Worker         |
