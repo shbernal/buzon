@@ -5,6 +5,7 @@
   <img alt="buzon: disposable and long-lived email addresses on your own domain, for you and your agents" src="assets/banner/banner-light.svg">
 </picture>
 
+[![npm][npm-badge]][npm]
 [![License][license-badge]][license]
 [![Bun][bun-badge]][bun]
 
@@ -169,6 +170,8 @@ machine only.
 - [Files](docs/files.md)
 - [Upgrading](docs/upgrading.md)
 
+[npm]: https://www.npmjs.com/package/@shbernal/buzon
+[npm-badge]: https://img.shields.io/npm/v/@shbernal/buzon?style=for-the-badge&color=2f5fa7&logo=npm&logoColor=white
 [license]: LICENSE
 [license-badge]: https://img.shields.io/github/license/shbernal/buzon?style=for-the-badge&color=c8452f
 [bun]: https://bun.sh
