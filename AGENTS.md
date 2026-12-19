@@ -4,12 +4,13 @@
 
 - Key commands
   - `bun test`
-  - `bun run lint`, `bun run typecheck`, `bun run format:check`
+  - `bun run lint`, `bun run typecheck`, `bun run format:check`, `bun run prose`
 
 - Key documentation
   - [docs/deploying.md](docs/deploying.md)
   - [docs/tiers.md](docs/tiers.md)
   - [docs/files.md](docs/files.md)
+  - [docs/upgrading.md](docs/upgrading.md)
 
 - Rules
   - Public repo: no real domain, email, account id or local path. Examples use `example.com`.

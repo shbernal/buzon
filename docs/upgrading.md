@@ -13,7 +13,7 @@ buzon upgrade --to v1.14.0
 3. For each new `db/` patch: run it against the live database, skip it, or stop.
 4. Deploy the new release, wait until the instance reports it, and record the tag.
 
-Answering no, or stopping at a patch, leaves the instance on the old release with the patches
+Declining the deploy, or stopping at a patch, leaves the instance on the old release with the patches
 applied so far. Running `upgrade` again offers the same patches, so skip the ones already
 applied.
 
