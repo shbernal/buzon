@@ -31,7 +31,7 @@ async function output(cmd: string[], cwd: string): Promise<string> {
   return out
 }
 
-function capture(cmd: string[], cwd?: string): { code: number; out: string } {
+function capture(cmd: string[], cwd?: string): { code: number | null; out: string } {
   const result = Bun.spawnSync(cmd, { cwd, stdout: 'pipe', stderr: 'inherit' })
   return { code: result.exitCode, out: result.stdout.toString() }
 }
@@ -157,6 +157,6 @@ export function templateDiff(older: string, newer: string): string {
     join(older, file),
     join(newer, file),
   ])
-  if (code > 1) throw new Error('could not diff the wrangler templates')
+  if (code === null || code > 1) throw new Error('could not diff the wrangler templates')
   return out
 }
